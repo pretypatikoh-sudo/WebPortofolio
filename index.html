@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prety Patikoh | Personal Portfolio</title>
+  <meta name="description" content="Portofolio pribadi Prety Patikoh, mahasiswa Sistem Informasi Universitas Pamulang.">
+  <link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== NAVIGASI ========== -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><img src="assets/flower.svg" alt="" width="30" height="30"> Prety Patikoh</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">My Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+  <!-- ========== HOME ========== -->
+  <section id="home" class="hero section soft">
+    <img class="deco deco-tr" src="assets/bouquet.svg" alt="">
+    <img class="deco deco-bl" src="assets/bouquet.svg" alt="">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+          <p class="eyebrow">Halo, selamat datang</p>
+          <h1>Saya <span>Prety Patikoh</span></h1>
+          <p class="lead">Mahasiswa semester 5 Program Studi Sistem Informasi di Universitas Pamulang.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+            <a href="#projects" class="btn btn-pink">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-outline-plum">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <!-- GANTI FOTO: simpan foto di folder assets, lalu ubah nilai src -->
+          <img class="profile" src="assets/profile.png" alt="Foto profil Prety Patikoh">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ME ========== -->
+  <section id="about" class="section">
+    <img class="deco deco-tl" src="assets/flower.svg" alt="">
+    <div class="container">
+      <h2 class="title">About Me</h2>
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card-soft h-100">
+            <p>Perkenalkan, nama saya Prety Patikoh. Saya merupakan mahasiswa semester 5 Program Studi Sistem Informasi di Universitas Pamulang. Saya memiliki ketertarikan dalam bidang teknologi informasi, terutama dalam pembuatan website, desain web, dan pengembangan aplikasi.</p>
+            <p class="mb-0">Selama kuliah, saya sudah mempelajari beberapa hal yang berkaitan dengan pemrograman, seperti HTML, CSS, JavaScript, database, dan pembuatan aplikasi sederhana. Saya juga senang mencoba hal-hal baru, mengembangkan ide, serta belajar dari setiap tugas dan proyek yang dikerjakan. Bagi saya, proses belajar bukan hanya tentang memahami teori, tetapi juga bagaimana menerapkannya menjadi sebuah karya.</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card-soft edu h-100">
+            <h3>Pendidikan</h3>
+            <dl class="mb-0">
+              <dt>Universitas</dt><dd>Universitas Pamulang</dd>
+              <dt>Program Studi</dt><dd>Sistem Informasi</dd>
+              <dt>Semester</dt><dd class="mb-0">5</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section soft">
+    <img class="deco deco-tr small-deco" src="assets/flower.svg" alt="">
+    <div class="container">
+      <h2 class="title">Skills</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>HTML</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18c2 0 1-3 2-4s7 1 7-5c0-5-4-9-9-9z"/><path d="M7.5 11h.01M10 7.5h.01M15 7.5h.01"/></svg></span><h3>CSS</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4c-4 0-1 7-5 8 4 1 1 8 5 8M16 4c4 0 1 7 5 8-4 1-1 8-5 8"/></svg></span><h3>JavaScript</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4L10 14M14 4l6 6M9 13c-4 0-3 5-6 7 4 1 9 0 9-4"/></svg></span><h3>Web Design</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.700 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>Database</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><h3>Flutter</h3></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="card-soft tile h-100"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h7M9 16h7"/></svg></span><h3>Microsoft Office</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <img class="deco deco-bl" src="assets/bouquet.svg" alt="">
+    <div class="container">
+      <h2 class="title">Projects</h2>
+      <div class="row g-4">
+        <!-- Proyek 1 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-moneytrack.png" alt="Ilustrasi placeholder MoneyTrack – Aplikasi Catatan Keuangan Pribadi" loading="lazy">
+            <div class="body">
+              <h3>MoneyTrack – Aplikasi Catatan Keuangan Pribadi</h3>
+              <p>Aplikasi sederhana untuk membantu pengguna mencatat pemasukan dan pengeluaran agar keuangan sehari-hari lebih teratur.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20MoneyTrack%20%E2%80%93%20Aplikasi%20Catatan%20Keuangan%20Pribadi">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+        <!-- Proyek 2 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-air-minum.png" alt="Ilustrasi placeholder Kalkulator Kebutuhan Air Minum" loading="lazy">
+            <div class="body">
+              <h3>Kalkulator Kebutuhan Air Minum</h3>
+              <p>Aplikasi untuk menghitung perkiraan kebutuhan air minum harian berdasarkan berat badan pengguna, dilengkapi fitur hitung dan reset.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20Kalkulator%20Kebutuhan%20Air%20Minum">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+        <!-- Proyek 3 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-love-calculator.png" alt="Ilustrasi placeholder Love Calculator Pro" loading="lazy">
+            <div class="body">
+              <h3>Love Calculator Pro</h3>
+              <p>Aplikasi kalkulator kecocokan dengan tampilan menarik, tombol interaktif, dan indikator hasil perhitungan.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20Love%20Calculator%20Pro">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+        <!-- Proyek 4 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-seminar.png" alt="Ilustrasi placeholder Website Seminar Teknologi Informasi" loading="lazy">
+            <div class="body">
+              <h3>Website Seminar Teknologi Informasi</h3>
+              <p>Website informasi kegiatan seminar yang mencakup beranda, pembicara, jadwal acara, dokumentasi, dan registrasi.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20Website%20Seminar%20Teknologi%20Informasi">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+        <!-- Proyek 5 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-portofolio.png" alt="Ilustrasi placeholder Website Portofolio Pribadi" loading="lazy">
+            <div class="body">
+              <h3>Website Portofolio Pribadi</h3>
+              <p>Website untuk memperkenalkan diri, menampilkan pendidikan, kemampuan, proyek, dan kontak pribadi.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20Website%20Portofolio%20Pribadi">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+        <!-- Proyek 6 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card-soft project h-100">
+            <img src="assets/project-butik.png" alt="Ilustrasi placeholder Analisis Sistem Informasi Toko Busana Butik Baju Ulpah" loading="lazy">
+            <div class="body">
+              <h3>Analisis Sistem Informasi Toko Busana Butik Baju Ulpah</h3>
+              <p>Analisis sistem informasi usaha butik yang membahas proses penjualan, pencatatan stok barang, transaksi, dan pengelolaan data usaha.</p>
+              <a class="btn btn-sm btn-outline-plum mt-auto align-self-start" href="mailto:pretypatikoh@gmail.com?subject=Tanya%20proyek%3A%20Analisis%20Sistem%20Informasi%20Toko%20Busana%20Butik%20Baju%20Ulpah">Tanya via Email</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MY HOBBIES ========== -->
+  <section id="hobbies" class="section soft">
+    <img class="deco deco-tl" src="assets/flower.svg" alt="">
+    <div class="container">
+      <h2 class="title">My Hobbies</h2>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-4 col-lg"><div class="card-soft tile h-100"><span class="icon round"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9l17-5 1 3M8 8L7 5M13 6l-1-3"/></svg></span><h3>Menonton Film</h3></div></div>
+        <div class="col-6 col-md-4 col-lg"><div class="card-soft tile h-100"><span class="icon round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4L10 14M14 4l6 6M9 13c-4 0-3 5-6 7 4 1 9 0 9-4"/></svg></span><h3>Menggambar</h3></div></div>
+        <div class="col-6 col-md-4 col-lg"><div class="card-soft tile h-100"><span class="icon round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg></span><h3>Fotografi</h3></div></div>
+        <div class="col-6 col-md-4 col-lg"><div class="card-soft tile h-100"><span class="icon round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>Coding</h3></div></div>
+        <div class="col-6 col-md-4 col-lg"><div class="card-soft tile h-100"><span class="icon round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4zM9 10V6a3 3 0 016 0v4"/></svg></span><h3>Berbelanja</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <img class="deco deco-tr" src="assets/bouquet.svg" alt="">
+    <div class="container">
+      <h2 class="title">Contact</h2>
+      <p class="closing">Itulah sedikit gambaran mengenai diri saya, kemampuan, dan beberapa proyek yang pernah saya kerjakan selama menjadi mahasiswa. Saya menyadari bahwa kemampuan saya masih perlu terus dikembangkan. Oleh karena itu, saya akan terus belajar, mencoba hal baru, dan menambah pengalaman agar bisa menjadi lebih baik lagi, khususnya dalam bidang teknologi informasi.</p>
+      <div class="card-soft contact-card mx-auto">
+        <dl class="row mb-3">
+          <dt class="col-sm-4">Nama</dt><dd class="col-sm-8">Prety Patikoh</dd>
+          <dt class="col-sm-4">Email</dt><dd class="col-sm-8"><a id="emailText" href="mailto:pretypatikoh@gmail.com">pretypatikoh@gmail.com</a></dd>
+          <dt class="col-sm-4">Universitas</dt><dd class="col-sm-8">Universitas Pamulang</dd>
+          <dt class="col-sm-4">Program Studi</dt><dd class="col-sm-8">Sistem Informasi</dd>
+          <!-- NIM: hapus tanda komentar baris di bawah ini, lalu isi NIM
+          <dt class="col-sm-4">NIM</dt><dd class="col-sm-8">ISI_NIM_DI_SINI</dd>
+          -->
+        </dl>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+          <a class="btn btn-pink" href="mailto:pretypatikoh@gmail.com?subject=Halo%20Prety">Kirim Email</a>
+          <button type="button" id="copyEmail" class="btn btn-outline-plum">Salin Email</button>
+        </div>
+        <p id="copyStatus" class="text-center small mt-2 mb-0" role="status"></p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container text-center">
+      <img src="assets/flower.svg" alt="" width="40" height="40">
+      <p class="mb-1 mt-2">&copy; <span id="year">2026</span> Prety Patikoh</p>
+      <p class="mb-3 small">Sistem Informasi &middot; Universitas Pamulang</p>
+      <a href="#home" class="btn btn-light btn-sm rounded-pill px-3">Kembali ke Atas &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
